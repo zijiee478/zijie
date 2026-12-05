@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从选择时段到确认和取消，重点演示时段被占用后的恢复路径。">
+  <title>校园摄影棚预约｜作品案例</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true">CV</span>个人作品集</a>
+      <nav aria-label="网站导航"><a href="./#works">作品</a><a href="resume.html">简历</a><a href="./#contact">联系</a></nav>
+    </div>
+  </header>
+  <main class="wrap case">
+    <a class="back" href="./#works">返回作品</a>
+    <header class="hero">
+      <p class="label">个人概念 · 网页交互设计</p>
+      <h1>校园摄影棚预约</h1>
+      <p>时段在提交时被占用了，不必从首页重来。保留原日期和摄影棚，只重选时间。</p>
+      <div class="buttons prototype-links" role="group" aria-label="交互演示">
+        <a class="button button-accent" href="studio-demo.html">试用网页演示</a>
+        <a class="button button-outline" href="https://www.figma.com/proto/ibon8hbSU3cf07GVgPtEz3?page-id=0%3A1&amp;node-id=8%3A253&amp;starting-point-node-id=8%3A253&amp;scaling=scale-down">Figma：时段冲突</a>
+        <a class="button button-outline" href="https://www.figma.com/proto/ibon8hbSU3cf07GVgPtEz3?page-id=0%3A1&amp;node-id=8%3A204&amp;starting-point-node-id=8%3A204&amp;scaling=scale-down">Figma：完整流程</a>
+      </div>
+    </header>
+    <div class="case-grid">
+      <section class="case-block case-wide design-choice" aria-labelledby="choice">
+        <p class="case-kicker">关键交互</p>
+        <h2 id="choice">只让用户重选失效的那一步</h2>
+        <p>浏览时显示可预约，不代表提交时还能约。比较的是两种设计方案，而不是改版前后的测试数据。</p>
+        <div class="route-compare">
+          <div class="route route-alt">
+            <h3>备选：从头预约</h3>
+            <ol><li>提交失败</li><li>回到入口</li><li>重新找摄影棚和日期</li><li>再选时间</li></ol>
+          </div>
+          <div class="route route-kept">
+            <h3>采用：保留原日期</h3>
+            <ol><li>提示时段已被占用</li><li>返回当天的时段列表</li><li>另选一个时段并提交</li></ol>
+          </div>
+        </div>
+        <p>演示会把原时段标为「已占用」，并把焦点移到提示；用户无需重新输入仍然有效的信息。</p>
+      </section>
+      <section class="case-block case-wide">
+        <h2>两轮试用观察</h2>
+        <dl class="observations">
+          <div><dt>常规预约与取消</dt><dd>电脑端完成预约并取消，未反馈犹豫。</dd></div>
+          <div><dt>时段冲突后的重选</dt><dd>在同一天换了一个时段，完成预约。</dd></div>
+        </dl>
+        <p>试用只覆盖这两条路径，不能据此判断整体易用性。当前保留同日重选流程；下次试用可观察用户是否能看懂原时段为何不可选。</p>
+      </section>
+      <section class="case-block case-wide">
+        <h2>项目范围与产出</h2>
+        <p>面向有课程作业或小组拍摄需求的同学。项目包含预约流程、黑白线框、Figma 原型与网页演示，涵盖选时段、确认、查看和取消。演示使用模拟数据，不提供实际场地预约。</p>
+      </section>
+      <section class="case-block case-wide">
+        <h2>三张黑白线框</h2>
+        <p>点击任一线框查看原图。SVG 可导入设计工具继续编辑。</p>
+        <div class="screens">
+          <figure><a href="wireframe-01-select.svg"><img src="wireframe-01-select.svg" width="1000" height="570" alt="选时段线框原图"></a><figcaption>选时段</figcaption></figure>
+          <figure><a href="wireframe-02-confirm.svg"><img src="wireframe-02-confirm.svg" width="1000" height="570" alt="确认预约线框原图"></a><figcaption>确认预约</figcaption></figure>
+          <figure><a href="wireframe-03-bookings.svg"><img src="wireframe-03-bookings.svg" width="1000" height="570" alt="我的预约线框原图"></a><figcaption>我的预约</figcaption></figure>
+        </div>
+      </section>
+      <section class="case-block case-wide">
+        <h2>体验任务</h2>
+        <ol>
+          <li>任选一个可预约时段，进入确认页。</li>
+          <li>勾选「模拟所选时段在提交时刚被占用」，然后提交。</li>
+          <li>在原日期选一个新时段并确认，在「我的预约」中查看并取消。</li>
+        </ol>
+        <div class="buttons"><a class="button" href="studio-demo.html">打开网页演示</a></div>
+      </section>
+    </div>
+    <footer class="contact"><a href="./#works">返回作品集首页</a></footer>
+  </main>
+</body>
+</html>

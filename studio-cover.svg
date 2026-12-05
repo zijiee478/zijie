@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="560" viewBox="0 0 840 560" role="img" aria-labelledby="t">
+<title id="t">校园摄影棚预约：时段冲突后重选</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#2f534c"/><stop offset="1" stop-color="#162d28"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d0eadc" stroke-opacity=".10"/></pattern>
+<filter id="shadow" x="-.2" y="-.2" width="1.5" height="1.6"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#08120e" flood-opacity=".35"/></filter>
+</defs>
+<rect width="840" height="560" fill="url(#bg)"/><rect width="840" height="560" fill="url(#grid)"/>
+<circle cx="725" cy="107" r="135" fill="none" stroke="#c3df8b" opacity=".24"/><circle cx="725" cy="107" r="164" fill="none" stroke="#c3df8b" opacity=".20"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="89" y="61" width="662" height="420" rx="23" fill="#f7faf5" filter="url(#shadow)"/>
+<path d="M90 116H750" stroke="#dce5df"/><circle cx="122" cy="89" r="5" fill="#8eaaa0"/><circle cx="140" cy="89" r="5" fill="#a9bdb5"/><circle cx="158" cy="89" r="5" fill="#c5d2cd"/>
+<text x="183" y="95" font-size="17" font-weight="700" fill="#243d35">校园摄影棚 · A 棚</text>
+<text x="125" y="169" font-size="32" font-weight="700" fill="#182f27">选择拍摄时段</text>
+<text x="125" y="199" font-size="17" fill="#4d665c">12 月 11 日 · 周五</text>
+<rect x="125" y="224" width="590" height="64" rx="10" fill="#f2ead2"/><circle cx="152" cy="256" r="10" fill="#795e24"/>
+<text x="152" y="261" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">!</text>
+<text x="174" y="250" font-size="17" font-weight="700" fill="#59401c">原时段已占用</text>
+<text x="174" y="272" font-size="14" fill="#624a25">已保留日期和摄影棚，请重选时段。</text>
+<g fill="#fbfcf8" stroke="#c5d2ca"><rect x="125" y="312" width="184" height="78" rx="9"/><rect x="326" y="312" width="184" height="78" rx="9"/><rect x="527" y="312" width="188" height="78" rx="9" fill="#d9edbd" stroke="#719146" stroke-width="2"/></g>
+<g font-size="22" font-weight="700" fill="#243d35"><text x="142" y="345">13:30</text><text x="343" y="345">15:00</text><text x="544" y="345">16:30</text></g>
+<g font-size="15" fill="#456055"><text x="142" y="370">可预约</text><text x="343" y="370">已占用</text><text x="544" y="370" font-weight="700">已选中</text></g>
+<rect x="561" y="411" width="154" height="43" rx="8" fill="#22483a"/><text x="638" y="438" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">确认新时段</text></g></svg>

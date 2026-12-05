@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>校园摄影棚预约 · 交互演示</title>
+  <link rel="stylesheet" href="studio-demo.css">
+  <script src="studio-demo.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="studio-case.html" aria-label="返回校园摄影棚预约案例">
+        <span class="brand-icon" aria-hidden="true">◉</span> 校园摄影棚
+      </a>
+      <nav aria-label="预约导航">
+      <button type="button" data-view="select">预约时段</button>
+      <button type="button" data-view="bookings">我的预约</button>
+    </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="topline">
+      <a class="case-link" href="studio-case.html">返回作品案例</a>
+      <span class="demo-label">交互演示 · 示例日期与库存</span>
+    </div>
+    <section id="app" aria-label="摄影棚预约"></section>
+    <noscript>请启用 JavaScript 后打开交互演示。</noscript>
+    <footer class="demo-footer">
+      <span>预约数据仅保存在当前浏览器。</span>
+      <button type="button" id="reset">重置演示</button>
+    </footer>
+  </main>
+  <div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+  <dialog id="cancel-dialog" aria-labelledby="cancel-title" aria-describedby="cancel-details">
+    <form method="dialog">
+      <h2 id="cancel-title">取消这条预约？</h2>
+      <p id="cancel-details"></p>
+      <div class="dialog-actions">
+        <button class="button" value="keep" autofocus>保留预约</button>
+        <button class="button primary" value="cancel">确认取消</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
