@@ -28,10 +28,36 @@ aside{background:#f3f5ef}.tag{background:#e4eee3;color:#24503c}.actions a{text-d
   section+section{margin-top:4mm}h2{font-size:11pt;margin-bottom:2mm;padding-bottom:1.5mm}
   h3,p,.tag,.contacts,.meta,.entry a{font-size:10pt}.entry+.entry{margin-top:2mm;padding-top:2mm}
 }
+
+@media screen{
+ :root{color-scheme:light;color:#242033;background:#faf7f2;--blue:#6646a1;--muted:#574e63;--line:#e6dce9;--navy:#312641}
+ body{min-height:100vh;background:radial-gradient(ellipse at 0 0,#f9cfe1,transparent 48%),radial-gradient(ellipse at 96% 91%,#c5ecf0,transparent 50%),radial-gradient(ellipse at 83% 4%,#fcf0bb,transparent 58%),linear-gradient(125deg,#fae6e9,#fcf0df 48%,#eaecf5);padding-top:clamp(.75rem,2.5vw,1.5rem)}
+ :focus-visible{outline-color:#6646a1}a{text-underline-offset:.22em}
+ header,main{width:min(1080px,calc(100% - clamp(1.5rem,8vw,7rem)));margin-inline:auto}
+ header{background:#fffdf9ed;border:1px solid #fff;border-radius:21px;box-shadow:0 10px 36px #4e305015}
+ .bar{min-height:65px;padding:.45rem clamp(.7rem,2.2vw,1.65rem);flex-wrap:wrap}
+ .brand{gap:.65rem;font-size:.95rem}.mark{display:grid;border-radius:50%;background:#2b2634;color:#fff;font-family:serif;font-size:1.04rem;letter-spacing:0}
+ .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:#fffdf9;border-color:#e2d5e8;color:#312641}.btn:hover{background:#f5edf8;filter:none}.btn.primary{background:#312641;border-color:#312641;color:white}.btn.primary:hover{background:#503d69}
+ main{margin-top:clamp(.85rem,3vw,1.75rem);padding:0}
+ .sheet{border-radius:24px;border-color:#fff;background:#fffdfaf5;box-shadow:0 20px 55px #58406720}
+ .hero{position:relative;color:#242033;background:radial-gradient(ellipse at 8% 0,#f4d7ef,transparent 72%),linear-gradient(120deg,#fff5e5 40%,#e4f3ef);border-bottom:1px solid var(--line);padding:clamp(1.4rem,4.5vw,3rem);gap:clamp(.9rem,3.5vw,2rem)}
+ .portrait{width:clamp(66px,9vw,94px);border:3px solid #fffaf8;border-radius:16px;box-shadow:0 8px 24px #745b8824}
+ h1{font-weight:850;letter-spacing:-.045em}.role{color:#6646a1;font-weight:790;font-size:clamp(1rem,2.3vw,1.3rem)}.contacts{color:#50485c}.contacts a:hover{color:var(--blue)}
+ aside{background:#f8f3fa}.tag{color:#593d86;background:#eee4f6;border-radius:999px;padding:.25rem .66rem}.content{background:#fffdf9}
+ aside,.content{padding:clamp(1.15rem,3.35vw,2.25rem)}
+ h2::before{width:7px;height:7px;border-radius:50%;background:#6646a1}
+ dialog{background:#fffdfa;box-shadow:0 24px 70px #30244435}dialog::backdrop{background:#31264196}.dialog-head,.dialog-foot{background:#fffdf9}input,textarea{border-color:#d7cadd}
+ @media(max-width:420px){.bar{gap:.35rem;padding:.6rem}.actions{gap:.3rem}.actions .btn{padding-inline:.5rem}.hero{align-items:center}.portrait{width:62px}.contacts{margin-top:.5rem}}
+}
+@media print{
+ body{color:#242033}
+ .hero{color:#242033;padding-inline:0}.role,.contacts,.meta,.entry a{color:#493468}
+ h2::before{background:#6646a1}.tag{background:white;color:#493468;border:1px solid #ded5e5;border-radius:1em}
+}
 </style>
 </head>
 <body>
-<header><div class="bar"><div class="brand"><span class="mark" aria-hidden="true">CV</span>个人简历</div><div class="actions"><a class="btn" href="./">返回作品集</a><button class="btn" id="print">打印 / PDF</button><button class="btn primary" id="edit">填写简历</button></div></div></header>
+<header><div class="bar"><div class="brand"><span class="mark" aria-hidden="true">李</span>个人简历</div><div class="actions"><a class="btn" href="./">返回作品集</a><button class="btn" id="print">打印 / PDF</button><button class="btn primary" id="edit">填写简历</button></div></div></header>
 <main>
 <article class="sheet" aria-label="简历预览">
 <div class="hero"><img class="portrait" src="resume-photo.webp" alt="个人证件照" width="1462" height="2047"><div class="identity"><h1 id="name"></h1><p class="role" id="role"></p><ul class="contacts" id="contacts"></ul></div></div>
@@ -64,4 +90,5 @@ aside{background:#f3f5ef}.tag{background:#e4eee3;color:#24503c}.actions a{text-d
 <script src="resume.js" defer></script>
 </body>
 </html>
+
 
