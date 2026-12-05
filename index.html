@@ -35,15 +35,14 @@ h1{font-size:clamp(2.65rem,6.15vw,5.2rem);line-height:1.05;letter-spacing:-.045e
 <figure class="portrait-show"><span class="bubble b1" aria-hidden="true"></span><span class="bubble b2" aria-hidden="true"></span><span class="bubble b3" aria-hidden="true"></span><div class="photo-frame"><img src="portfolio-portrait-soft.png" alt="李子杰的个人形象照" width="1070" height="1470" fetchpriority="high"></div><figcaption class="photo-tag"><span>求职方向</span><strong>软件 UI / 交互设计实习</strong></figcaption></figure></section></main></div>
 
 <section class="frame works-list" id="works" aria-labelledby="works-title">
-<p class="kicker">SELECTED WORK</p><h2 id="works-title">精选作品</h2><p class="works-intro">一个移动友好的预约流程，一个面向协作的桌面工作台。</p>
+<p class="kicker">SELECTED WORK</p><h2 id="works-title">精选作品</h2><p class="works-intro">两个移动端场景：预约遇到冲突，二手相机到场后发现与卖家描述不一致。</p>
 <div class="projects-grid">
 <article class="project-card"><p class="kicker">01 / 网页交互</p><h3>校园摄影棚预约</h3><p>提交时段被占用后，保留日期和场地，让用户只重选时间。</p>
 <section class="app" aria-label="预约交互小样"><p class="date">周五 · 校园摄影棚 A 棚</p><div class="slot-list" role="group" aria-label="周五拍摄时段"><span class="old">15:00<span>已占用</span></span><button class="slot" type="button" data-time="16:30" aria-pressed="false">16:30<span>可预约</span></button><button class="slot" type="button" data-time="18:00" aria-pressed="false">18:00<span>可预约</span></button></div><p class="observation" id="chosen" role="status">试一试：在同一天换个时间。</p></section>
 <div class="actions"><a class="btn primary" href="studio-case.html">阅读预约案例</a><a class="btn secondary" href="studio-demo.html">试用预约演示</a></div></article>
-<article class="project-card"><p class="kicker">02 / 桌面软件概念 · 初版</p><h3>CAD / SketchUp 文件交接台</h3><p>小组交图时，快速确认该接哪一版、批注写在哪一版、下一版改了什么。</p>
-<div class="project-visual" aria-label="找最新版、查看对应批注、模拟提交新版本"><span><b>V3</b> 找最新版</span><span><b>01</b> 查看批注</span><span><b>V4</b> 提交待复核</span></div>
-<p>以风景园林小组作业为模拟场景，尚未做用户验证。</p><div class="actions"><a class="btn primary" href="handoff.html">体验交接台初版</a></div></article>
+<article class="project-card"><p class="kicker">02 / 微信小程序概念 · 可交互</p><h3>镜集 · 二手相机验机</h3><p>把卖家发布图、现场观察和收货决定放在一条流程里。没核实的项目，不算验收通过。</p><div class="project-visual" aria-label="浏览商品、对照验机、记录差异"><span><b>01</b> 浏览商品</span><span><b>02</b> 对照验机</span><span><b>03</b> 决定收货</span></div><p>以校园面交为模拟场景，区分外观、功能和随附配件。</p><div class="actions"><a class="btn primary" href="handoff.html">体验镜集</a><a class="btn secondary" href="handoff.html#research">看设计依据</a></div></article>
 </div></section>
 <footer class="frame footer" id="contact"><strong>软件 UI / 交互设计实习</strong><a href="mailto:guannei_2024@qq.com">guannei_2024@qq.com</a></footer>
 <script>const times=[...document.querySelectorAll(".slot")];const statusLine=document.getElementById("chosen");times.forEach(b=>b.addEventListener("click",()=>{times.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));statusLine.textContent="已改选周五 "+b.dataset.time+"。这是预览，未实际预约。"}));</script>
 </body></html>
+
