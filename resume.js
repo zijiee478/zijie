@@ -14,8 +14,7 @@ const defaults = {
   }],
   experience: [
     {title: "环境艺术学院分团委学生会", meta: "执行主席 · 曾任外联部部长", description: "2026 年 6 月获评外联部优秀部长，并当选执行主席。"},
-    {title: "校团委志愿服务中心", meta: "项目部干事", description: "获评校团委志愿服务中心优秀志愿者。"},
-    {title: "环境艺术学院沐艺志愿队", meta: "调度组队员", description: ""}
+    {title: "校团委志愿服务中心", meta: "项目部干事", description: "获评校团委志愿服务中心优秀志愿者。"}
   ]
 };
 const fields = [
@@ -50,12 +49,7 @@ try {
   if (saved && typeof saved === "object") {
     data = {...defaults, ...saved, email: saved.email || defaults.email};
     if (Array.isArray(saved.experience)) {
-      data.experience = saved.experience.map(entry => {
-        if (entry?.title === "环境艺术学院沐艺支援队" || entry?.title === "沐艺支援队") {
-          return {...entry, title: entry.title.replace("沐艺支援队", "沐艺志愿队")};
-        }
-        return entry;
-      });
+      data.experience = saved.experience.filter(entry => !/^(环境艺术学院)?沐艺(志愿|支援)队$/.test(entry?.title?.trim()));
     }
   }
 } catch {
