@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="李子杰的个人简历与 UI 设计作品">
 <title>李子杰｜个人简历</title>
+<link rel="stylesheet" href="site-theme.css?v=1">
 <style>
 :root{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#17283c;background:#eef2f7;--blue:#234ecb;--muted:#516177;--line:#dce4ef;--navy:#132746}
 *{box-sizing:border-box} body{margin:0} a{color:inherit} button,input,textarea{font:inherit} button{cursor:pointer} :focus-visible{outline:3px solid #5688ff;outline-offset:3px} [hidden]{display:none!important}
@@ -31,10 +32,10 @@ aside{background:#f3f5ef}.tag{background:#e4eee3;color:#24503c}.actions a{text-d
 
 @media screen{
  :root{color-scheme:light;color:#242033;background:#faf7f2;--blue:#6646a1;--muted:#574e63;--line:#e6dce9;--navy:#312641}
- body{min-height:100vh;background:radial-gradient(ellipse at 0 0,#f9cfe1,transparent 48%),radial-gradient(ellipse at 96% 91%,#c5ecf0,transparent 50%),radial-gradient(ellipse at 83% 4%,#fcf0bb,transparent 58%),linear-gradient(125deg,#fae6e9,#fcf0df 48%,#eaecf5);padding-top:clamp(.75rem,2.5vw,1.5rem)}
+ body{background:var(--wash) no-repeat var(--paper);background-size:100% 560px;min-height:100vh;padding-top:clamp(.75rem,2.5vw,1.5rem)}
  :focus-visible{outline-color:#6646a1}a{text-underline-offset:.22em}
  header,main{width:min(1080px,calc(100% - clamp(1.5rem,8vw,7rem)));margin-inline:auto}
- header{background:#fffdf9ed;border:1px solid #fff;border-radius:21px;box-shadow:0 10px 36px #4e305015}
+ header{background:#fffdf9ed;border:1px solid #fff;border-radius:21px;box-shadow:var(--lift)}
  .bar{min-height:65px;padding:.45rem clamp(.7rem,2.2vw,1.65rem);flex-wrap:wrap}
  .brand{gap:.65rem;font-size:.95rem}.mark{display:grid;border-radius:50%;background:#2b2634;color:#fff;font-family:serif;font-size:1.04rem;letter-spacing:0}
  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:#fffdf9;border-color:#e2d5e8;color:#312641}.btn:hover{background:#f5edf8;filter:none}.btn.primary{background:#312641;border-color:#312641;color:white}.btn.primary:hover{background:#503d69}
