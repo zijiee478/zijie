@@ -58,7 +58,8 @@ function steps(current) {
 }
 
 function intro(title, lead) {
-  return '<header class="intro"><h1 id="screen-title" tabindex="-1">' + title + '</h1><p>' + lead + '</p></header>';
+  const english = { "选择拍摄时段": "Select a time", "确认预约": "Review booking", "我的预约": "My bookings" };
+  return '<header class="intro"><h1 id="screen-title" tabindex="-1">' + title + '</h1><span class="intro-en" lang="en">' + english[title] + '</span><p>' + lead + '</p></header>';
 }
 
 function facts(rows) {
@@ -72,9 +73,10 @@ function bookingFacts(onDay, atSlot) {
 }
 
 function selectPage() {
-  const days = weekdays.map((weekday, index) =>
-    '<button class="day" data-day="' + index + '" aria-label="' + dayName(index) + '" aria-pressed="' + (day === index) + '"><small>' + weekday + '</small><strong>' + (7 + index) + '</strong></button>'
-  ).join("");
+  const days = weekdays.map((weekday, index) => {
+    const remaining = times.filter((_, i) => ["可预约","已选"].includes(slotStatus(index, i))).length;
+    return '<button class="day" data-day="' + index + '" aria-label="' + dayName(index) + '" aria-pressed="' + (day === index) + '"><small>' + weekday + '</small><strong>' + (7 + index) + '</strong><small class="availability">' + (remaining ? '剩 ' + remaining + ' 场' : '暂无余位') + '</small></button>';
+  }).join("");
   const slots = times.map((time, index) => {
     const status = slotStatus(day, index);
     const unavailable = status === "已占用" || status === "已预约";
@@ -91,7 +93,7 @@ function selectPage() {
     '<div class="layout"><section class="panel" aria-labelledby="dates-title"><div class="section-title"><h2 id="dates-title">选择日期</h2><p class="muted">2026 年 12 月 7–13 日</p></div>' +
     '<div class="days" role="group" aria-label="可预约日期">' + days + '</div>' +
     '<div class="slot-section"><div class="section-title"><h2 id="slots-title">可预约时段</h2><p class="muted">每场 1 小时</p></div>' +
-    '<div class="slots" role="group" aria-labelledby="slots-title">' + slots + '</div></div></section>' +
+    '<ul class="legend" aria-label="时段状态图例"><li>可预约</li><li>已选</li><li>不可选</li></ul><div class="slots" role="group" aria-labelledby="slots-title">' + slots + '</div></div></section>' +
     '<aside class="panel summary"><h2>预约摘要</h2>' + bookingFacts(day, slot) +
     '<button class="button primary" data-action="review" ' + (slot === null ? "disabled" : "") + '>下一步：确认预约</button></aside></div>';
 }
@@ -107,7 +109,7 @@ function reviewPage() {
 
 function bookingsPage() {
   const cards = data.bookings.map((booking, index) => '<li class="panel">' +
-    '<div class="booking-top"><h2>校园摄影棚 · A 棚</h2><span class="tag">' + (booking.cancelled ? "已取消" : "已确认") + '</span></div>' +
+    '<div class="booking-top"><h2>校园摄影棚 · A 棚</h2><span class="tag' + (booking.cancelled ? ' is-cancelled' : '') + '">' + (booking.cancelled ? "已取消" : "已确认") + '</span></div>' +
     facts([["日期", dayName(booking.day)], ["时段", times[booking.slot]]]) +
     (booking.cancelled ? "" : '<div class="actions"><button class="button" data-cancel="' + index + '" aria-label="取消 ' +
       dayName(booking.day) + " " + times[booking.slot] + ' 的预约">取消预约</button></div>') + '</li>').join("");
