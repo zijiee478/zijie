@@ -1,77 +1,27 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="李子杰的软件 UI 与交互设计作品集。湖北美术学院风景园林在读。">
-<meta name="theme-color" content="#f6f3eb">
-<title>李子杰｜软件 UI 与交互设计作品集</title>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="李子杰的软件 UI 与交互设计作品集，湖北美术学院风景园林在读。"><meta name="theme-color" content="#fbe5e9"><title>李子杰｜软件 UI 与交互设计作品集</title>
 <style>
-:root{color-scheme:light;--paper:#f6f3eb;--card:#fffcf6;--ink:#232f43;--muted:#4f5a69;--rule:#c8c5bb;--accent:#8c3f2f;--blue:#dfe6eb;--gutter:clamp(1rem,4vw,4.5rem);--serif:"Noto Serif CJK SC","Songti SC","SimSun",serif;font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif;background:var(--paper);color:var(--ink)}
-*{box-sizing:border-box}body{margin:0;line-height:1.65}a{color:inherit;text-underline-offset:.22em}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}h1,h2,h3,p,figure,dl,dd{margin:0}.frame{width:min(100% - 2 * var(--gutter),1180px);margin-inline:auto}.skip{position:absolute;top:1rem;left:1rem;transform:translateY(-200%);z-index:1;background:var(--card);padding:.65rem}.skip:focus{transform:none}
-.mast{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--rule)}.signature{display:inline-flex;align-items:center;gap:.75rem;text-decoration:none;line-height:1.2}.seal{width:38px;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);font:700 1.25rem var(--serif)}.signature b{display:block;font-weight:750}.signature small{display:block;color:var(--muted);font-size:.8rem;margin-top:.25rem;letter-spacing:.13em}nav{display:flex;align-items:center;gap:clamp(.75rem,3vw,2rem)}nav a{display:grid;place-items:center;min-height:44px;padding-inline:.2rem;font-size:.95rem;text-decoration:none}nav a:hover{text-decoration:underline;color:var(--accent)}
-.intro{display:grid;grid-template-columns:1fr minmax(280px,.85fr);gap:clamp(1.5rem,4vw,4.75rem);align-items:center;padding-block:clamp(2.2rem,5vw,4.4rem) clamp(1.8rem,4vw,3rem)}
-.kicker{display:flex;align-items:center;gap:.65rem;color:var(--accent);font-size:.86rem;letter-spacing:.12em;font-weight:750}.kicker::before{content:"";width:25px;height:2px;background:currentColor;flex:none}
-h1{font-family:var(--serif);font-size:clamp(3.2rem,7.6vw,6.65rem);line-height:1.03;letter-spacing:.045em;margin:.6rem 0 .8rem;color:var(--ink)}.thesis{font:700 clamp(1.42rem,2.45vw,2.14rem)/1.32 var(--serif);letter-spacing:.035em}.summary{margin-top:.8rem;max-width:36em;color:var(--muted);line-height:1.8}.actions{display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.2rem}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.52rem .95rem;border:1px solid var(--ink);text-decoration:none;font-weight:700;font-size:.94rem}.btn.primary{background:var(--ink);color:white}.btn.primary:hover{background:#364964}.btn.secondary:hover{background:var(--blue)}
-.figure{background:var(--blue);border:1px solid #aeb9c2;padding:.85rem .9rem .7rem;min-width:0}.figure svg{width:100%;height:auto;display:block}.figure figcaption{display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;padding-top:.55rem;border-top:1px solid #aeb9c2;font-size:.82rem;font-weight:650;color:#405066}.figure figcaption span:last-child{color:#4f5a69;font-weight:500}
-.profile{display:grid;grid-template-columns:1.15fr 1fr .9fr;margin:0;padding:.9rem 0;border-block:1px solid var(--rule);gap:.6rem 1.15rem}.profile div+div{border-left:1px solid var(--rule);padding-left:clamp(.75rem,2vw,1.55rem)}.profile dt,.category{font-size:.84rem;letter-spacing:.095em;font-weight:720;color:var(--accent)}.profile dd{font-size:.97rem;font-weight:600;margin-top:.15rem}
-.work{padding-block:clamp(2rem,4.5vw,3.5rem) 0;scroll-margin-top:.75rem}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem 1.2rem;flex-wrap:wrap;margin-bottom:.9rem}.section-head h2,.contact h2{font:700 clamp(1.7rem,3vw,2.3rem)/1.25 var(--serif);letter-spacing:.045em}.section-head p{color:var(--muted);font-size:.91rem}
-.project{border:1px solid var(--rule);background:var(--card);display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr)}.project-info{padding:clamp(1.25rem,3.6vw,3rem);align-self:center}.project h3{margin-top:.55rem;font:700 clamp(1.45rem,2.65vw,2.15rem)/1.3 var(--serif)}.project-info>p:not(.category){color:var(--muted);margin-top:.7rem;line-height:1.72}.case-visual{display:grid;place-content:center;background:#e0e6ec;padding:clamp(1.1rem,2.6vw,2rem);border-left:1px solid var(--rule);min-width:0}.case-visual img{display:block;width:100%;height:auto;border:1px solid #738293}
-.contact{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem 1.75rem;border-top:1px solid var(--rule);padding:1.15rem 0 2rem;margin-top:clamp(2.25rem,5vw,4rem)}.contact h2{font-size:1.45rem}.contact p{color:var(--muted);margin-top:.25rem}.contact a{font-weight:700;color:var(--accent);overflow-wrap:anywhere}
-@media(max-width:790px){.intro{grid-template-columns:1fr;align-items:start}.figure{max-width:570px}.project{grid-template-columns:1fr}.case-visual{border-left:0;border-top:1px solid var(--rule)}}
-@media(max-width:460px){nav{gap:.55rem}nav a{font-size:.87rem}.profile{grid-template-columns:1fr 1fr}.profile div{min-width:0}.profile div:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--rule);padding:.56rem 0 0}.profile dd{font-size:.89rem}.figure figcaption{font-size:.76rem}.intro{padding-top:1.8rem}h1{font-size:3.6rem}}
-@media(max-width:350px){.seal{display:none}nav{gap:.4rem}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">跳到主要内容</a>
-<header class="frame mast">
-<a class="signature" href="./" aria-label="李子杰，作品集首页"><span class="seal" aria-hidden="true">李</span><span><b>李子杰</b><small>设计作品集</small></span></a>
-<nav aria-label="网站导航"><a href="#works">作品</a><a href="resume.html">简历</a><a href="#contact">联系</a></nav>
-</header>
-<main class="frame" id="main">
-<section class="intro" aria-labelledby="page-title">
-<div>
-<p class="kicker">软件 UI／交互设计</p>
-<h1 id="page-title">李子杰</h1>
-<p class="thesis">从空间动线到界面流程</p>
-<p class="summary">我在湖北美术学院读风景园林。做空间设计时，我关心人怎么走、先看到什么；做界面时，我也从这两个问题出发，梳理操作路径和信息层级。</p>
-<div class="actions"><a class="btn primary" href="#works">查看作品</a><a class="btn secondary" href="resume.html">查看简历</a></div>
-</div>
-<figure class="figure">
-<svg viewBox="0 0 520 318" role="img" aria-labelledby="drawing-title">
-<title id="drawing-title">设计示意图：从左侧的地形等高线过渡到右侧的三步操作路径</title>
-<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#8195a5" stroke-opacity=".34" stroke-width="1"/></pattern><clipPath id="plot"><rect x="1" y="1" width="518" height="316"/></clipPath><path id="contour" d="M-43 234C23 228 28 134 74 123C122 111 119 159 166 166C210 173 206 110 232 86C260 61 282 70 313 49"/></defs>
-<rect x="1" y="1" width="518" height="316" fill="url(#grid)" stroke="#a9b8c4"/>
-<g clip-path="url(#plot)" fill="none" stroke="#526f85" stroke-width="1.4" opacity=".79"><use href="#contour" y="-72"/><use href="#contour" y="-48"/><use href="#contour" y="-24"/><use href="#contour"/><use href="#contour" y="24"/><use href="#contour" y="48"/><use href="#contour" y="72"/><use href="#contour" y="96"/><use href="#contour" y="120"/></g>
-<path d="M15 233C75 219 100 272 156 227S231 114 282 114" fill="none" stroke="#8c3f2f" stroke-width="2.8" stroke-dasharray="5 7" stroke-linecap="round"/>
-<path d="M282 114H342V166H410V226H484" fill="none" stroke="#8c3f2f" stroke-width="3" stroke-linejoin="round"/>
-<g fill="#f6f3eb" stroke="#8c3f2f" stroke-width="2.1"><circle cx="282" cy="114" r="7"/><circle cx="342" cy="166" r="7"/><circle cx="410" cy="226" r="7"/></g><circle cx="484" cy="226" r="5" fill="#8c3f2f"/>
-<g fill="#2b4154" font-family="system-ui,sans-serif" font-size="16" font-weight="600"><text x="292" y="102">找到入口</text><text x="355" y="153">选择时段</text><text x="429" y="213">确认</text></g>
-<path d="M23 41H80M23 41V52M51.5 41V48M80 41V52M474 46H498M486 34V58" stroke="#50697e" fill="none"/>
-</svg>
-<figcaption><span>动线与流程示意</span><span>等高线 × 操作节点</span></figcaption>
-</figure>
-</section>
-<dl class="profile" aria-label="教育背景">
-<div><dt>院校</dt><dd>湖北美术学院</dd></div>
-<div><dt>专业</dt><dd>风景园林本科</dd></div>
-<div><dt>毕业时间</dt><dd>预计 2028 年</dd></div>
-</dl>
-<section class="work" id="works" aria-labelledby="works-title">
-<div class="section-head"><h2 id="works-title">精选作品</h2><p>方案说明・交互原型</p></div>
-<article class="project">
-<div class="project-info">
-<p class="category">个人概念项目 · 网页交互设计</p>
-<h3>校园摄影棚预约</h3>
-<p>提交时发现所选时段被占用，如何让同学不用重来？保留摄影棚和日期，只重选时段。案例记录了设计取舍和两轮试用观察。</p>
-<div class="actions"><a class="btn primary" href="studio-case.html">查看案例</a><a class="btn secondary" href="studio-demo.html">试用演示</a></div>
-</div>
-<div class="case-visual"><img src="studio-cover.svg" width="840" height="560" alt="摄影棚预约原型：遇到时段冲突时，保留日期并重选"></div>
-</article>
-</section>
-</main>
-<footer class="frame contact" id="contact"><div><h2>联系我</h2><p>求职方向：软件 UI／交互设计实习</p></div><a href="mailto:guannei_2024@qq.com">guannei_2024@qq.com</a></footer>
-</body>
-</html>
+:root{color-scheme:light;--ink:#242033;--sub:#50485c;--violet:#6646a1;--paper:#faf7f2;--line:#ded5e5;font:16px/1.65 system-ui,"Microsoft YaHei","PingFang SC",sans-serif;background:var(--paper);color:var(--ink)}
+*{box-sizing:border-box}body{margin:0}h1,h2,h3,p{margin:0}a{color:inherit;text-underline-offset:.22em}a:focus-visible,button:focus-visible{outline:3px solid #6646a1;outline-offset:4px}.frame{width:min(1150px,calc(100% - clamp(2rem,8vw,7rem)));margin-inline:auto}
+.banner{text-align:center;font-size:.82rem;background:#f9f4f7;border-bottom:1px solid #e9dfea;padding:.32rem .65rem;color:#52415b}.opening{padding-block:1.2rem 2.6rem;background:radial-gradient(ellipse at 1% 5%,#f9cfe1 0%,transparent 41%),radial-gradient(ellipse at 93% 85%,#c5ecf0 0%,transparent 46%),radial-gradient(ellipse at 82% 6%,#fcf0bb 0%,transparent 62%),linear-gradient(125deg,#fae6e9 0%,#fcf0df 48%,#eaecf5 100%)}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:.7rem 1.2rem;min-height:65px;padding:.45rem clamp(.7rem,2.2vw,1.65rem);border:1px solid #fff;border-radius:21px;background:#fffdf9e6;box-shadow:0 10px 36px #4e305015}.signature{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;font-weight:790;font-size:.9rem;white-space:nowrap}.seal{background:#2b2634;border-radius:50%;width:34px;aspect-ratio:1;display:grid;place-items:center;color:#fff;font-family:serif;font-size:1.04rem}nav{display:flex;align-items:center;gap:clamp(.3rem,2.4vw,1.5rem);flex-wrap:wrap}nav a{display:inline-flex;align-items:center;padding:.42rem .52rem;min-height:42px;text-decoration:none;font-weight:630;font-size:.9rem}nav a:hover{color:var(--violet);text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.4rem,6vw,5rem);align-items:center;padding:clamp(1.85rem,5vw,4.2rem) clamp(.15rem,2vw,1.5rem) 1.15rem}.hello,.flag{display:inline-flex;align-items:center;gap:.55rem;background:#fffaf1d4;border:1px solid #fff;border-radius:30px;padding:.24rem .76rem;font-size:.83rem;font-weight:700;color:#514259}.hello::before{content:"";width:.48rem;aspect-ratio:1;background:#35846e;border-radius:50%}
+h1{font-size:clamp(2.65rem,6.15vw,5.2rem);line-height:1.05;letter-spacing:-.045em;font-weight:850;margin:.72rem 0 .8rem}.introline{color:var(--violet);font-weight:810;font-size:clamp(1.25rem,2.7vw,1.9rem);line-height:1.35}.bio{color:var(--sub);margin-top:.95rem;max-width:33em}.chips{display:flex;gap:.45rem;flex-wrap:wrap;list-style:none;padding:0;margin:.95rem 0 0}.chips li{background:#fffaf6d6;border:1px solid #fff;border-radius:.55rem;color:#52455c;padding:.29rem .63rem;font-weight:630;font-size:.85rem}
+.actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.15rem}.btn{display:inline-flex;align-items:center;justify-content:center;padding:.59rem .98rem;min-height:46px;border-radius:12px;font-weight:760;font-size:.95rem;border:1px solid #d9cce1;background:#fffdf7;text-decoration:none}.btn.primary{background:#312641;color:#fff;border-color:#312641}.btn.primary:hover{background:#503d69}.btn.secondary:hover{background:#f3eafb}
+.visual{position:relative;padding:1.4rem .9rem;isolation:isolate;min-width:0}.visual::before{content:"";position:absolute;pointer-events:none;inset:1% 4% 4% 7%;border-radius:50%;background:linear-gradient(155deg,#fff5b8cc,#c7cef0c9 50%,#a5e6dfaa);border:1px solid #fff;z-index:-1}.bubble{position:absolute;z-index:-1;border:1px solid #fffc;width:42px;aspect-ratio:1;border-radius:50%;background:linear-gradient(150deg,#fff9,#d7d9ff60);box-shadow:inset 0 3px 7px #fff8;pointer-events:none}.b1{left:0;top:20%}.b2{right:0;top:5%;width:32px}.b3{right:6%;bottom:6%;width:58px}
+.app{margin:0 auto;width:min(100%,426px);position:relative;border:1px solid #fff;border-radius:25px;background:#fffdfbea;box-shadow:0 22px 64px #563b7130;padding:clamp(.95rem,3vw,1.65rem)}.app-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem}.app-header h2{font-size:1.14rem}.flag{color:#593d86;border-color:#efdef3;background:#f3e8f8;font-size:.74rem}.date{font-size:.88rem;color:var(--sub);margin:.22rem 0 .85rem}.slot-list{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}.slot,.old{min-width:0;border:1px solid #e1d8eb;border-radius:11px;background:#f6f1fb;text-align:left;padding:.55rem .62rem;color:#4a366e;font-family:inherit;font-size:.9rem;font-weight:700;line-height:1.4}.slot{cursor:pointer}.slot:hover,.slot[aria-pressed=true]{background:#e7dcf8;border-color:#8a65bd}.old{background:#f3f0f0;color:#635a62;display:block}.slot span,.old span{display:block;margin-top:.18rem;font-size:.75rem;font-weight:650}.observation{padding:.55rem .65rem;border-radius:9px;margin-top:.75rem;background:#eef7f5;color:#285a55;font-size:.83rem;min-height:2.45rem}.quiet{display:block;margin-top:.7rem;font-size:.8rem;color:#61566d}
+.work{padding-block:2.1rem}.work p{color:var(--sub);margin-top:.43rem;max-width:42em}.kicker{color:var(--violet);font-weight:750;font-size:.85rem;letter-spacing:.08em}.work h2{font-size:clamp(1.45rem,3vw,2.1rem);margin-top:.35rem}.footer{border-top:1px solid var(--line);padding:1rem 0 1.7rem;display:flex;gap:.55rem 1.4rem;flex-wrap:wrap;justify-content:space-between}.footer a{color:var(--violet);overflow-wrap:anywhere}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:.65rem}.visual{padding:.8rem .25rem}.b1{display:none}}@media(max-width:470px){.mast{align-items:flex-start;flex-direction:column;padding:.55rem .7rem .18rem;gap:.16rem}.mast nav{gap:.5rem}.mast nav a{padding-inline:.3rem}.opening{padding-top:.68rem;padding-bottom:1.75rem}.slot-list{gap:.38rem}}
 
+.hero{padding-block:clamp(1.7rem,4.4vw,3.55rem) clamp(.7rem,3vw,2rem)}.portrait-show{position:relative;isolation:isolate;margin:0;display:grid;place-items:center;padding:1.45rem clamp(1.2rem,5vw,4rem) .75rem;min-width:0}.portrait-show::before{content:"";position:absolute;z-index:-1;width:93%;aspect-ratio:1.12;border-radius:50%;background:linear-gradient(145deg,#fff3bfaa,#e2d8f7db 52%,#b8e8e1ce);border:1px solid #fff9;transform:rotate(-13deg)}.photo-frame{position:relative;width:min(100%,330px);aspect-ratio:.83;overflow:hidden;border:4px solid #fff6f3;border-radius:50% 50% 24px 24px / 34% 34% 24px 24px;box-shadow:0 20px 58px #493d5733;background:#e9e4dd}.photo-frame img{display:block;position:absolute;width:214%;height:auto;max-width:none;left:-57%;top:-75%;}.photo-tag{position:absolute;bottom:2rem;right:0;padding:.54rem .83rem;display:grid;gap:.05rem;border-radius:14px;background:#fffdf9ef;border:1px solid #fff;box-shadow:0 8px 28px #51457424;color:#423450;font-size:.85rem}.photo-tag span{color:#6646a1;font-size:.72rem;font-weight:720}.bubble{z-index:0}.b1{left:4%;top:22%}.b2{right:4%;top:13%}.b3{right:4%;bottom:10%}
+.work-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.84fr);align-items:center;gap:clamp(1.4rem,4vw,4rem);padding-block:clamp(2rem,4vw,3.45rem)}.work .app{margin:0;width:100%;box-shadow:0 14px 40px #50326913;border-color:#ded5e5}.work .app h2{font-size:1.12rem;margin:0}.work .app p{margin-top:.45rem}
+@media(max-width:760px){.portrait-show{margin-top:.5rem;padding:1rem 1.4rem .55rem;width:min(100%,480px);justify-self:center}.photo-frame{width:min(84%,310px)}.photo-tag{right:0;bottom:1.35rem}.work-grid{grid-template-columns:1fr}.work .app{max-width:520px}}
+</style></head><body>
+
+<div class="opening"><header class="frame mast"><a class="signature" href="#home"><span class="seal" aria-hidden="true">李</span>李子杰 · 设计作品集</a><nav aria-label="网站导航"><a href="#home">关于我</a><a href="#works">精选作品</a><a href="resume.html">简历</a><a href="#contact">联系</a></nav></header>
+<main class="frame" id="home"><section class="hero" aria-labelledby="hello"><div><span class="hello">HELLO / 你好</span><h1 id="hello">Hi，<br>我是李子杰</h1><p class="introline">软件 UI / 交互设计</p><p class="bio">湖北美术学院风景园林在读，预计 2028 年毕业。我把做空间设计时对动线和信息层级的关注，带进软件界面。</p><ul class="chips"><li>风景园林</li><li>界面流程</li><li>交互原型</li></ul><div class="actions"><a class="btn primary" href="studio-demo.html">试用预约演示</a><a class="btn secondary" href="resume.html">查看简历</a></div></div>
+<figure class="portrait-show"><span class="bubble b1" aria-hidden="true"></span><span class="bubble b2" aria-hidden="true"></span><span class="bubble b3" aria-hidden="true"></span><div class="photo-frame"><img src="portfolio-portrait.jpg" alt="李子杰的个人形象照" width="1536" height="2048" fetchpriority="high"></div><figcaption class="photo-tag"><span>求职方向</span><strong>软件 UI / 交互设计实习</strong></figcaption></figure></section></main></div>
+<section class="frame work work-grid" id="works" aria-labelledby="works-title"><div class="work-copy"><p class="kicker">精选作品</p><h2 id="works-title">校园摄影棚预约</h2><p>提交时才发现时段被占用，不用从头再来。保留场地和日期，只重选时间。</p><div class="actions"><a class="btn secondary" href="studio-case.html">阅读完整案例</a></div></div><section class="app" aria-labelledby="mini"><div class="app-header"><h2 id="mini">校园摄影棚预约</h2><span class="flag">交互小样</span></div><p class="date">周五 · 校园摄影棚 A 棚</p><div class="slot-list" role="group" aria-label="周五拍摄时段"><span class="old">15:00<span>已占用</span></span><button class="slot" type="button" data-time="16:30" aria-pressed="false">16:30<span>可预约</span></button><button class="slot" type="button" data-time="18:00" aria-pressed="false">18:00<span>可预约</span></button></div><p class="observation" id="chosen" role="status">15:00 临时被占，试试在同一天换个时间。</p><a class="quiet" href="studio-case.html">这个交互为什么这样设计？</a></section></section>
+<footer class="frame footer" id="contact"><strong>软件 UI / 交互设计实习</strong><a href="mailto:guannei_2024@qq.com">guannei_2024@qq.com</a></footer>
+<script>const times=[...document.querySelectorAll(".slot")];const statusLine=document.getElementById("chosen");times.forEach(b=>b.addEventListener("click",()=>{times.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));statusLine.textContent="已改选周五 "+b.dataset.time+"。这是预览，未实际预约。"}));</script>
+</body></html>
