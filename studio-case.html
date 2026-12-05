@@ -7,6 +7,13 @@
   <title>校园摄影棚预约｜作品案例</title>
   <link rel="stylesheet" href="site-theme.css?v=1">
   <link rel="stylesheet" href="portfolio.css?v=2">
+<style>
+.recovery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:1rem 0 0;gap:.55rem;max-width:51rem}
+.recovery li{position:relative;display:grid;gap:.15rem;border:1px solid var(--line);background:#fffdf9;border-radius:12px;padding:.65rem .75rem;font-weight:750}
+.recovery li:nth-child(2){background:var(--lavender)}.recovery li:last-child{background:var(--mint);border-color:#cde7df}
+.recovery small{color:var(--muted);font-size:.79rem;font-weight:600}
+@media(max-width:540px){.recovery{grid-template-columns:1fr}}
+</style>
 </head>
 <body class="site-subpage">
   <header class="site-mast">
@@ -19,6 +26,11 @@
       <p class="label">个人概念 · 网页交互设计</p>
       <h1>校园摄影棚预约</h1>
       <p>时段在提交时被占用了，不必从首页重来。保留原日期和摄影棚，只重选时间。</p>
+      <ol class="recovery" aria-label="时段冲突后的恢复流程">
+        <li><small>01 / 提交时</small>提交失败：时段被占用</li>
+        <li><small>02 / 系统保留</small>保留原日期和摄影棚</li>
+        <li><small>03 / 用户只需</small>同日重选并确认</li>
+      </ol>
       <div class="buttons prototype-links" role="group" aria-label="交互演示">
         <a class="button button-accent" href="studio-demo.html">试用网页演示</a>
         <a class="button button-outline" href="https://www.figma.com/proto/ibon8hbSU3cf07GVgPtEz3?page-id=0%3A1&amp;node-id=8%3A253&amp;starting-point-node-id=8%3A253&amp;scaling=scale-down">Figma：时段冲突</a>

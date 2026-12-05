@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="风景园林小组作业的文件交接概念原型：版本、批注和提交。"><title>文件交接台｜李子杰作品集</title><link rel="stylesheet" href="site-theme.css?v=1"><style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}.wrap{width:var(--frame);margin:auto}a{color:var(--violet);text-underline-offset:.23em}.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);font-weight:790}.site-mast nav{display:flex;gap:1rem;flex-wrap:wrap}.site-mast nav a{display:flex;align-items:center;min-height:44px;font-size:.92rem}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(1.9rem,5vw,3.6rem);line-height:1.12;letter-spacing:-.03em}.lead{padding:clamp(1.4rem,4vw,2.6rem) 0 1rem;display:grid;gap:.6rem}.lead p,.muted{color:var(--muted)}.steps{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;list-style:none;margin:.15rem 0}.steps li,.badge{display:inline-flex;background:var(--lavender);color:#593d86;border-radius:99px;padding:.25rem .65rem;font-size:.82rem;font-weight:720}.badge{width:max-content;max-width:100%}.badge.latest{background:var(--mint);color:#285a55}.badge.pending{background:#fff0d9;color:#735017}
+.workbench{display:grid;grid-template-columns:minmax(175px,.85fr) minmax(0,2.35fr) minmax(165px,.85fr);align-items:start;gap:.8rem}.panel{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--lift);padding:clamp(.8rem,2.15vw,1.4rem)}.panel h2{font-size:1.08rem;margin-bottom:.6rem}.row{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}.bar{justify-content:space-between;margin-bottom:.65rem}.caption{font-size:.8rem;color:var(--muted)}button,textarea{font:inherit}button{cursor:pointer}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:.45rem .75rem;font-weight:680;color:var(--deep)}.btn:hover{background:var(--lavender)}.btn.primary{background:var(--deep);color:white;border-color:var(--deep)}.btn.primary:hover{background:#503d69}.stack{display:grid;gap:.48rem;padding:0;list-style:none}.pick{text-align:left;width:100%;min-height:46px;border:1px solid var(--line);border-radius:12px;background:white;padding:.55rem .65rem;color:var(--ink);overflow-wrap:anywhere}.pick:hover,.pick[aria-pressed="true"]{background:var(--lavender);border-color:#9376ba}.pick b{display:block}.pick span{font-size:.78rem;color:var(--muted)}.pick b+.badge{margin-top:.2rem}
+.board{width:100%;display:block;height:auto;background:#eef6f0;border-radius:14px;border:1px solid #d2e0d9}.comment{padding:.75rem .85rem;background:#f6effb;border-radius:12px;margin:.7rem 0}.comment h3{font-size:.98rem}.comment p{margin-top:.25rem;overflow-wrap:anywhere}.note{margin-top:.65rem;font-size:.87rem}.extra{border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;margin-top:.7rem}.extra ul{margin-top:.25rem;padding-inline-start:1.2rem}.status{min-height:1.55em;font-weight:650;color:#285a55}.foot{padding:1.15rem 0 2rem}.foot .panel{margin-top:1rem}.foot p+p{margin-top:.55rem}.field{display:grid;gap:.3rem;margin:.65rem 0}.field textarea{width:100%;min-height:5.5rem;resize:vertical;border:1px solid #b9a5ca;padding:.5rem;border-radius:9px}.error{color:#8e322e}.actions{margin-top:.7rem}[hidden]{display:none!important}
+@media(max-width:960px){.workbench{grid-template-columns:minmax(155px,.75fr) minmax(0,2fr)}.version-panel{grid-column:1/-1}.version-panel .stack{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}}
+@media(max-width:610px){.workbench{grid-template-columns:1fr}.version-panel{grid-column:auto;grid-row:2}.lead{gap:.45rem}}
+</style></head><body class="site-subpage">
+<header class="site-mast"><a class="brand" href="./"><span class="site-mark" aria-hidden="true">李</span>李子杰 · 设计作品集</a><nav aria-label="网站导航"><a href="./#works">返回精选作品</a><a href="resume.html">简历</a></nav></header>
+<main class="wrap"><div class="lead"><span class="badge">桌面软件概念 · 初版</span><h1>CAD / SketchUp 文件交接台</h1><p>同一个文件，可以有多个版本。每条批注只跟着它所属的那一版。</p><ol class="steps"><li>01 找最新版</li><li>02 看对应批注</li><li>03 模拟提交新版本</li></ol><p class="caption">示例项目：校园入口景观｜不读取 CAD/SU 文件，不上传任何内容。</p></div>
+<div class="workbench">
+<section class="panel" aria-labelledby="files-title"><h2 id="files-title">项目文件</h2><ul class="stack" id="files"></ul></section>
+<section class="panel" aria-labelledby="current"><div class="row bar"><h2 id="current" tabindex="-1">当前版本</h2><span id="state" class="badge"></span></div>
+<svg class="board" viewBox="0 0 500 234" role="img" aria-labelledby="board-title"><title id="board-title">校园入口平面示意</title><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d8e5dc"/></pattern></defs><rect width="500" height="234" fill="url(#grid)"/><rect x="23" y="31" width="112" height="150" rx="9" fill="#d3e9d7"/><rect x="343" y="44" width="128" height="137" rx="9" fill="#d3e9d7"/><path id="path-width" d="M165 234V127Q165 103 191 103H319V0" fill="none" stroke="#b39ad3" stroke-width="28"/><path d="M165 234V127Q165 103 191 103H319V0" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/><circle cx="166" cy="175" r="12" fill="#593d86"/><text x="166" y="180" fill="#fff" text-anchor="middle" font-family="system-ui" font-size="12">1</text><text x="25" y="23" fill="#385949" font-family="system-ui" font-size="14">教学区</text><text x="350" y="32" fill="#385949" font-family="system-ui" font-size="14">绿化区</text><text id="plan-label" x="190" y="200" fill="#372456" font-family="system-ui" font-size="14">入口路径</text></svg>
+<p class="caption">示意图，不是原始设计文件或实测图纸。</p>
+<div class="comment"><h3 id="comment-title"></h3><p id="comment-text"></p></div>
+<div class="row"><button class="btn" type="button" id="compare" aria-expanded="false" aria-controls="comparison">对比上一版</button><button class="btn primary" type="button" id="new-version">模拟提交新版本</button></div>
+<section class="extra" id="comparison" hidden aria-labelledby="compare-title"><h3 id="compare-title">与上一版对比</h3><ul id="changes"></ul></section>
+<form id="submit-form" class="extra" hidden><h3 id="submit-title">提交新版本</h3><p id="parent-version" class="caption"></p><label class="field" for="summary">变更说明<textarea id="summary" maxlength="220" required placeholder="例如：补充入口路径的无障碍坡道尺寸"></textarea></label><p class="error" id="error" role="alert"></p><div class="row actions"><button type="submit" class="btn primary">确认模拟提交</button><button type="button" class="btn" id="cancel-submit">取消</button></div></form>
+<p class="status note" id="result" role="status"></p></section>
+<section class="panel version-panel" aria-labelledby="versions-title"><h2 id="versions-title">版本记录</h2><ol class="stack" id="versions"></ol><p class="caption note">「最新」不等于「已复核」。</p></section></div>
+<footer class="foot"><section class="panel"><h2>这个原型在验证什么？</h2><p>先区分最新版和已复核版，再让批注留在对应版本。提交新版本时保留上一版，组员不会把「收到新文件」误当成「改动已通过」。</p><p class="muted">目前仅有示例数据，尚未做用户测试。下一步：请一位做过小组交图的同学找出最新版、读出入口批注，再提交一版，记录哪里需要提示。</p></section></footer>
+</main><script>
+"use strict";
+const fixtures=[
+ {name:"入口总平面.dwg",kind:"CAD · 总平面",versions:[
+  {n:3,status:"待修改",comment:"入口路径再加宽，图中 ① 处请补上无障碍坡道尺寸。",change:"新增入口路径圈注，供小组交接。",width:28,label:"入口路径 · 2.4 m"},
+  {n:2,status:"已复核",comment:"确认教学区与绿化区边界，本版不涉及坡道。",change:"校对教学区与绿化区边界。",width:20,label:"入口路径 · 1.8 m"}
+ ]},
+ {name:"入口体块.skp",kind:"SketchUp · 体块",versions:[
+  {n:2,status:"已复核",comment:"体块位置与总平面一致，下一步核对入口高差。",change:"移动服务台体块，对齐主入口轴线。",width:24,label:"入口轴线"},
+  {n:1,status:"已归档",comment:"此版仅用于讨论初始布局。",change:"建立初始体块。",width:18,label:"初始体块轴线"}
+ ]}
+];
+const g=id=>document.getElementById(id), storage="zijie-handoff-preview-v1";
+const db=fixtures.map(f=>({...f,versions:[...f.versions]}));
+try{const saved=JSON.parse(localStorage.getItem(storage)||"[]");if(Array.isArray(saved)) db.forEach((f,i)=>{const records=saved[i];if(Array.isArray(records)){const extra=records.filter((v,j)=>v&&v.n===f.versions[0].n+j+1&&typeof v.change==="string"&&v.change.length<=220).map(v=>({n:v.n,status:"待复核",comment:"本版本暂无批注；上一版批注仍保存在原版本。",change:v.change,width:f.versions[0].width,label:f.versions[0].label}));f.versions.unshift(...extra.reverse());}});}catch{}
+let file=0, version=db[0].versions[0].n;
+const node=(type,text,cls)=>{const a=document.createElement(type);if(text)a.textContent=text;if(cls)a.className=cls;return a;};
+const focusVersion=()=>g("current").focus();
+function render(){
+ const f=db[file], idx=f.versions.findIndex(v=>v.n===version), v=f.versions[idx], previous=f.versions[idx+1];
+ g("files").replaceChildren();db.forEach((f,i)=>{
+  const li=node("li"),b=node("button","","pick");b.type="button";b.setAttribute("aria-pressed",String(file===i));b.append(node("b",f.name),node("span",f.kind+" · 最新 V"+f.versions[0].n));
+  b.addEventListener("click",()=>{file=i;version=f.versions[0].n;clearPanels();render();focusVersion();});li.append(b);g("files").append(li);
+ });
+ g("versions").replaceChildren();f.versions.forEach((x,i)=>{
+  const li=node("li"),b=node("button","","pick");b.type="button";b.setAttribute("aria-pressed",String(x.n===version));b.append(node("b","V"+x.n+" · "+x.status));if(!i)b.append(node("span","最新版","badge latest"));
+  b.addEventListener("click",()=>{version=x.n;clearPanels();render();focusVersion();});li.append(b);g("versions").append(li);
+ });
+ g("current").textContent=f.name+" · V"+v.n;
+ g("state").textContent=(idx===0?"最新版 · ":"历史版本 · ")+v.status;g("state").className="badge "+(v.status==="待复核"?"pending":idx===0?"latest":"");
+ g("board-title").textContent=f.name+" V"+v.n+" 的示例位置图";
+ g("path-width").setAttribute("stroke-width",String(v.width));g("plan-label").textContent=v.label;
+ g("comment-title").textContent="V"+v.n+" 的批注";g("comment-text").textContent=v.comment;
+ g("compare").disabled=!previous;
+ g("compare").textContent=previous?"对比 V"+previous.n:"无更早版本";
+ g("new-version").disabled=idx!==0;g("new-version").textContent=idx===0?"模拟提交新版本":"切换到最新版后提交";
+ g("changes").replaceChildren(node("li","V"+v.n+" 的变更："+v.change),...(previous?[node("li","V"+previous.n+" 的记录："+previous.change)]:[]));
+}
+function closeComparison(){g("comparison").hidden=true;g("compare").setAttribute("aria-expanded","false");}
+function closeForm(){g("submit-form").hidden=true;g("summary").value="";g("error").textContent="";}
+function clearPanels(){closeComparison();closeForm();g("result").textContent="";}
+g("compare").addEventListener("click",()=>{const opening=g("comparison").hidden;g("comparison").hidden=!opening;g("compare").setAttribute("aria-expanded",String(opening));});
+g("new-version").addEventListener("click",()=>{const n=db[file].versions[0].n;g("submit-title").textContent="模拟提交 V"+(n+1);g("parent-version").textContent="基于 V"+n+" 创建，不覆盖历史版本；提交后为待复核。";g("submit-form").hidden=false;g("error").textContent="";g("summary").focus();});
+g("cancel-submit").addEventListener("click",()=>{closeForm();g("new-version").focus();});
+g("submit-form").addEventListener("submit",e=>{
+ e.preventDefault();const change=g("summary").value.trim(),f=db[file],base=f.versions[0];
+ if(!change){g("error").textContent="请填写一条变更说明。";g("summary").focus();return;}
+ if(version!==base.n)return;
+ const next={...base,n:base.n+1,status:"待复核",change,comment:"本版本暂无批注；上一版批注仍保存在原版本。"};
+ f.versions.unshift(next);version=next.n;
+ const data=db.map((f,i)=>f.versions.filter(v=>v.n>fixtures[i].versions[0].n).reverse().map(v=>({n:v.n,change:v.change})));
+ let stored=true;try{localStorage.setItem(storage,JSON.stringify(data));}catch{stored=false;}
+ clearPanels();render();g("result").textContent="已模拟提交 V"+next.n+"，待复核。"+(stored?"数据仅保存在当前浏览器。":"当前浏览器无法保存，刷新将恢复示例。");focusVersion();
+});
+render();
+</script></body></html>
